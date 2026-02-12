@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pendler App: Heubach - Tübingen</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+    <link rel="icon" href="icon.svg" type="image/svg+xml">
+    
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" 
+          integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" 
+          crossorigin="" />
+</head>
+<body>
+
+<header>
+    <h1>Pendler App</h1>
+    <p>Heubach ↔ Tübingen</p>
+</header>
+
+<main>
+    <!-- Weather Section -->
+    <section class="card">
+        <h2>Aktuelles Wetter</h2>
+        <div class="weather-container">
+            <div id="weather-heubach" class="weather-card">
+                <div class="loader"></div>
+            </div>
+            <div id="weather-tuebingen" class="weather-card">
+                <div class="loader"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Route Section -->
+    <section class="card">
+        <h2>Strecke & Verkehr</h2>
+        <div id="map"></div>
+        
+        <div class="info-row">
+            <span><strong>Dauer (Standard):</strong></span>
+            <span id="travel-time">Lade...</span>
+        </div>
+        <div class="info-row">
+            <span><strong>Distanz:</strong></span>
+            <span id="travel-distance">Lade...</span>
+        </div>
+
+        <a href="https://www.google.com/maps/dir/?api=1&origin=Rodelwiesenstr.+17,+Heubach&destination=Bismarckstr.+72,+Tübingen&travelmode=driving" 
+           target="_blank" class="btn">
+           🚗 Live-Navigation starten
+        </a>
+        <p style="font-size: 0.8rem; text-align: center; margin-top: 0.5rem; color: #666;">
+            (Öffnet Google Maps für exakte Stau-Umfahrung)
+        </p>
+    </section>
+
+</main>
+
+<footer>
+    <p>&copy; 2026 Pendler App</p>
+</footer>
+
+<!-- Leaflet JS -->
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" 
+        integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" 
+        crossorigin=""></script>
+<script src="app.js"></script>
+
+</body>
+</html>
